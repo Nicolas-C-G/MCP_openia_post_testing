@@ -9,7 +9,6 @@ load_dotenv()
 
 mcp = FastMCP("postgres-mcp")
 
-# DB_DSN = postgresql://USERNAME:PASSWORD@HOST:PORT/DATABASE
 DB_DSN = os.environ["DB_DSN"]
 ALLOWED_SCHEMAS = {"public"}
 DEFAULT_LIMIT = 100
